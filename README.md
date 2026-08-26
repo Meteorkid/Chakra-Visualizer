@@ -4,6 +4,8 @@
 
 对准摄像头，通过不同手势释放 8 种忍术，支持双手同时施法！
 
+> 下载 · 文档 · 更新：<https://www.imagentx.top/zh/products/chakra-visualizer>
+
 ---
 
 ## 忍术列表
