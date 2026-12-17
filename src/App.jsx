@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import Tutorial from './components/Tutorial';
 import Camera from './components/Camera';
+import LicenseGate from './license/LicenseGate';
 import './App.css';
 
 function App() {
@@ -13,7 +14,7 @@ function App() {
   };
 
   return (
-    <>
+    <LicenseGate>
       {!showCamera ? (
         <Tutorial onStart={handleStart} />
       ) : (
@@ -21,7 +22,7 @@ function App() {
           <Camera initialJutsu={initialJutsu} onBack={() => { setInitialJutsu(null); setShowCamera(false); }} />
         </div>
       )}
-    </>
+    </LicenseGate>
   );
 }
 
