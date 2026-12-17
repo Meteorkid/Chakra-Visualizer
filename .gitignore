@@ -23,3 +23,8 @@ dist-ssr
 *.sln
 *.sw?
 .planning/
+
+# Env（.env.example 除外）
+.env
+.env.*
+!.env.example

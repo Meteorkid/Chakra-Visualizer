@@ -67,6 +67,21 @@ Chakra-Visualizer/
 
 ---
 
+## 授权与试用（官方版）
+
+官方托管/构建版提供 **7 天免费试用**；试用到期后锁定使用，但本地设置与数据会保留，输入激活码即可继续。一个激活码最多绑定 **3 台设备**，可在已激活设备上解绑释放名额；已激活后有 **3 天离线宽限**，联网会自动续期验证。建议价 **¥6.9（待确认）**。
+
+**许可证说明**：本项目源码以 [MIT 许可证](LICENSE) 开源，任何人可自行部署源码版且不受授权门限制（自部署时设 `VITE_SOFTWARE_LICENSE_ENABLED=false` 即可关闭）。收费对应的是官方构建/官方托管、激活授权与支持服务，而不是源码本身。
+
+授权服务 API base URL 可通过环境变量配置（见 `.env.example`，不要填入任何密钥）：
+
+```bash
+VITE_SOFTWARE_LICENSE_API_BASE=https://www.imagentx.top/api/software-licenses
+VITE_SOFTWARE_LICENSE_ENABLED=true
+```
+
+---
+
 ## 致谢
 
 原项目 [Jutsu-Visualizer](https://github.com/ubp-as/Jutsu-Visualizer) by Abdullah Salman
